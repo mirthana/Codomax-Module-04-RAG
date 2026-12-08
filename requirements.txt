@@ -1,0 +1,1 @@
+streamlit>=1.40.0\ngoogle-genai>=1.0.0\npypdf>=5.0.0\nnumpy>=1.26.0\n
